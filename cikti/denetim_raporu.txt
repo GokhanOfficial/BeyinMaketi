@@ -1,0 +1,12 @@
+GEÇTİ hemisfer kapalı yüzey: 184 üçgen, euler=2, öz kesişme=0
+GEÇTİ beyincik kapalı yüzey: 134 üçgen, euler=2, öz kesişme=0
+GEÇTİ beyin sapı kapalı yüzey: 80 üçgen, euler=2, öz kesişme=0
+GEÇTİ modüller iç içe geçmiyor: hemisfer/beyincik/sap kesişim=0
+GEÇTİ sergi ayağı dengesi: ağırlık merkezi destek alanının 25 mm içinde; maket ≈ 25 g
+GEÇTİ her yüz tam bir kez, ölçü korunuyor: en büyük köşe-köşe uzunluk farkı 0.0000 mm
+GEÇTİ kenar eşleşmesi: 481 katlama kenarı, 321 yapıştırma kenarı; her birinde tek kulakçık+tek hedef+eşsiz numara; en büyük boy farkı 0.0000 mm
+GEÇTİ yeniden katlama benzetimi: düz parça + kat açısı → 3B model; en büyük sapma 0.000 mm, dikişlerde en büyük açıklık 0.000 mm
+GEÇTİ düzlemde çakışma yok: yüz/kulakçık/parça çakışması=0; parçalar arası en az 3.1 mm; kenar boşluğu ≥7 mm
+GEÇTİ kulakçıklar hedef yüzün sınırını aşmıyor: 321 kulakçık, aşan=0, alan 6–149 mm² (ortanca 69)
+GEÇTİ PDF vektör çizgileri: 6 sayfa A4; 1588 yüz kenarının hepsi PDF’te doğru koordinatta (eksik=0)
+GEÇTİ baskı çözünürlüğü: doku 400 dpi, çizgiler/yazılar vektör

@@ -1,0 +1,7 @@
+# Generated/downloaded datasets and intermediate caches (regenerated via src/calistir.sh)
+veri/
+.venv/
+venv/
+__pycache__/
+*.pyc
+.DS_Store
